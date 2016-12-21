@@ -1,5 +1,5 @@
-# Transitime
-General documentation for the Transitime real-time transit information system. Transitime is a project created and managed by Swiftly, Inc. (www.goswift.ly).
+# Transitime 0.1 (beta)
+General documentation for the Transitime real-time transit information system. Transitime is a project created and managed by Swiftly, Inc. (www.goswift.ly). This is an early beta version of the software and it should not be used for production systems. If you would like access to the production grade version of Transitime, please reach out to the Swiftly team at contact@goswift.ly.
 
 ## Overview
 * [Overview](Overview)
